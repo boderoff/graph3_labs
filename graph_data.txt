@@ -1,0 +1,7 @@
+A B 4
+A C 1
+C B 2
+B D 5
+C D 8
+D E 3
+E
